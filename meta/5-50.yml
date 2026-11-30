@@ -16,7 +16,7 @@ progress_calculation_options:
     base_year: 2018
     target: 50
     target_year: 2030
-    direction: negative
+    direction: positive
 graph_type: line
 indicator_sort_order: '05-50'
 indicator_name: global_indicators.5-50-title
