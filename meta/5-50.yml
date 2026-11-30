@@ -13,30 +13,23 @@ progress_calculation_options:
         value: PARL_NAT
       - field: SEX
         value: F
-    direction: positive
-
-  - series: sdg_05_50
-    unit: PC_WMN
-    unit_column: UNIT_MEASURE
-    disaggregation:
-      - field: ORG_INST
-        value: GOV_NAT
-      - field: SEX
-        value: F
-    direction: positive
+    base_year: 2018
+    target: 50
+    target_year: 2030
+    direction: negative
 graph_type: line
 indicator_sort_order: '05-50'
 indicator_name: global_indicators.5-50-title
 source_active_1: true
-source_organisation_1: EIGE (GSD)
-source_url_1: ''
+source_organisation_1: ARS BiH, EIGE
+source_url_1: 'https://ec.europa.eu/eurostat/databrowser/view/sdg_05_50/default/table'
 graph_titles:
 - series: SERIES.sdg_05_50
   title: SERIES.sdg_05_50
-indicator_definition: global_indicators.5-50-definition
-rationale: global_indicators.5-50-intention
-methodology_characteristics: global_indicators.5-50-methodology
-long_objective: global_indicators.5-50-long_term_objective
+national_indicator_definition: global_indicators.5-50-definition_national
+national_rationale: global_indicators.5-50-intention_national
+national_methodology_characteristics: global_indicators.5-50-methodology_national
+national_long_objective: global_indicators.5-50-long_term_objective_national
 eu_indicator_definition: global_indicators.5-50-definition
 eu_rationale: global_indicators.5-50-intention
 eu_methodology_characteristics: global_indicators.5-50-methodology
