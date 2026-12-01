@@ -16,11 +16,15 @@ graph_type: line
 indicator_sort_order: '06-20'
 indicator_name: global_indicators.6-20-title
 source_active_1: true
-source_organisation_1: EUROSTAT
+source_organisation_1: BHAS
 source_url_1: 'https://ec.europa.eu/eurostat/databrowser/view/sdg_06_20/default/table'
 graph_titles:
 - series: SERIES.sdg_06_20
   title: SERIES.sdg_06_20
+national_indicator_definition: global_indicators.6-20-definition_national
+national_rationale: global_indicators.6-20-intention_national
+national_methodology_characteristics: global_indicators.6-20-methodology_national
+national_long_objective: global_indicators.6-20-long_term_objective_national
 eu_indicator_definition: global_indicators.6-20-definition
 eu_rationale: global_indicators.6-20-intention
 eu_methodology_characteristics: global_indicators.6-20-methodology
