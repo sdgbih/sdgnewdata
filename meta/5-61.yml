@@ -14,21 +14,22 @@ progress_calculation_options:
       - field: SEX
         value: F
     direction: positive
+    base_year: 2018
     target: 33
     target_year: 2026
 graph_type: line
 indicator_sort_order: '05-61'
 indicator_name: global_indicators.5-61-title
 source_active_1: true
-source_organisation_1: European Institute for Gender Equality (EIGE)
+source_organisation_1: ARS BIH, EIGE
 source_url_1: 'https://ec.europa.eu/eurostat/databrowser/view/sdg_05_61/default/table'
 graph_titles:
 - series: SERIES.sdg_05_61
   title: SERIES.sdg_05_61
-national_indicator_definition: global_indicators.5-61-definition
-national_rationale: global_indicators.5-61-intention
-national_methodology_characteristics: global_indicators.5-61-methodology
-national_long_objective: global_indicators.5-61-long_term_objective
+national_indicator_definition: global_indicators.5-61-definition_national
+national_rationale: global_indicators.5-61-intention_national
+national_methodology_characteristics: global_indicators.5-61-methodology_national
+national_long_objective: global_indicators.5-61-long_term_objective_national
 eu_indicator_definition: global_indicators.5-61-definition
 eu_rationale: global_indicators.5-61-intention
 eu_methodology_characteristics: global_indicators.5-61-methodology
