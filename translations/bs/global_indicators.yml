@@ -557,7 +557,7 @@ metadata-footer-label: Referentni metapodaci
 6-60-title: Indeks eksploatacije vode, plus (WEI+)
 6-60-definition: >-
   Indeks eksploatacije vode, plus (WEI+), mjeri potrošnju vode kao udio raspoloživih obnovljivih slatkovodnih resursa na određenoj teritoriji i u određenom periodu. Potrošnja vode predstavlja razliku između količine vode zahvaćene iz prirodnih izvora i količine vode vraćene u okoliš nakon upotrebe. Indikator pokazuje pritisak ljudskih aktivnosti na obnovljive vodne resurse. Vrijednosti iznad 20% uobičajeno se smatraju pokazateljem vodnog stresa, dok vrijednosti od 40% i više ukazuju na ozbiljan vodni stres.
-6-60-definition:_national: >-
+6-60-definition_national: >-
   Indeks eksploatacije vode, plus (WEI+), mjeri potrošnju vode u Bosni i Hercegovini kao udio raspoloživih obnovljivih slatkovodnih resursa. Potrošnja vode predstavlja razliku između količine vode zahvaćene iz prirodnih izvora i količine vode vraćene u okoliš nakon upotrebe. Indikator pokazuje pritisak ljudskih aktivnosti na vodne resurse, pri čemu niže vrijednosti ukazuju na manji pritisak.
 6-60-intention: >-
   Indikator izračunava Evropska agencija za okoliš (EEA) na osnovu podataka iz baze WISE SoE – Water Quantity (WISE 3) i drugih dostupnih izvora, uključujući podatke Eurostata, OECD-a, FAO-a i Zajedničkog istraživačkog centra Evropske komisije (JRC). U izračunu se koriste i metode procjene nedostajućih podataka. Indikator se izražava kao procenat obnovljivih slatkovodnih resursa, a podaci se objavljuju na godišnjem nivou.
