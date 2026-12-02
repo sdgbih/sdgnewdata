@@ -9,6 +9,7 @@ progress_calculation_options:
     unit: KGOE
     unit_column: UNIT_MEASURE
     direction: negative
+    base_year: 2015
 graph_type: line
 indicator_sort_order: '07-20'
 indicator_name: global_indicators.7-20-title
