@@ -18,7 +18,7 @@ graph_type: line
 indicator_sort_order: '07-40'
 indicator_name: global_indicators.7-40-title
 source_active_1: true
-source_organisation_1: Eurostat, Energy balance
+source_organisation_1: BHAS
 source_url_1: 'https://ec.europa.eu/eurostat/databrowser/view/sdg_07_40/default/table'
 footer_fields:
   - label: global_indicators.metadata-footer-label
@@ -26,9 +26,9 @@ footer_fields:
 graph_titles:
 - series: SERIES.sdg_07_40
   title: SERIES.sdg_07_40
-national_indicator_definition: global_indicators.7-40-definition
-national_rationale: global_indicators.7-40-intention
-national_methodology_characteristics: global_indicators.7-40-methodology
+national_indicator_definition: global_indicators.7-40-definition_national
+national_rationale: global_indicators.7-40-intention_national
+national_methodology_characteristics: global_indicators.7-40-methodology_national
 national_long_objective: global_indicators.7-40-long_term_objective_national
 eu_indicator_definition: global_indicators.7-40-definition
 eu_rationale: global_indicators.7-40-intention
