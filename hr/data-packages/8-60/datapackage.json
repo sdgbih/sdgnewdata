@@ -31,7 +31,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Stopa incidencije",
+                "Stopa na 100.000 zaposlenih osoba",
                 ""
               ]
             },
