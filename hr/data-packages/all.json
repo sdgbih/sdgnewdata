@@ -3936,6 +3936,17 @@
             "title": "SDG Varijable"
           },
           {
+            "name": "SEX",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Oba spola",
+                ""
+              ]
+            },
+            "title": "Spol"
+          },
+          {
             "name": "UNIT_MEASURE",
             "type": "string",
             "constraints": {

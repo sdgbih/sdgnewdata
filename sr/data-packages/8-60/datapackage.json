@@ -27,6 +27,17 @@
             "title": "SDG Варијабле"
           },
           {
+            "name": "SEX",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Оба пола",
+                ""
+              ]
+            },
+            "title": "Пол"
+          },
+          {
             "name": "UNIT_MEASURE",
             "type": "string",
             "constraints": {
