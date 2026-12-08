@@ -19,12 +19,12 @@ indicator_sort_order: '10-10'
 indicator_name: global_indicators.10-10-title
 
 source_active_1: true
-source_organisation_1: ESS (NA)
-source_url_1: 'https://ec.europa.eu/eurostat/databrowser/view/sdg_10_10/default/table'
+source_organisation_1: BHAS (NA)
+source_url_1: 'https://bhas.gov.ba/Calendar/Category/12?lang=en'
 
 source_active_2: true
-source_organisation_2: Agency for Statistics of Bosnia and Herzegovina (BHAS)
-source_url_2: 'https://bhas.gov.ba/Calendar/Category/12?lang=en'
+source_organisation_2: 
+source_url_2: 'https://ec.europa.eu/eurostat/databrowser/view/sdg_10_10/default/table'
 
 footer_fields:
   - label: global_indicators.metadata-footer-label
