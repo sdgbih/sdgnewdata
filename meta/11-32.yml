@@ -8,7 +8,7 @@ indicator_sort_order: '11-32'
 indicator_name: global_indicators.11-32-title
 source_active_1: true
 source_organisation_1: European Environment Agency (EEA)
-source_url_1: 'https://www.eea.europa.eu/en/datahub/datahubitem-view/33029ced-43e7-421a-8df1-1660fd590b74'
+source_url_1: 'https://ec.europa.eu/eurostat/databrowser/view/sdg_11_32/default/table'
 footer_fields:
   - label: global_indicators.metadata-footer-label
     value: '<a href="https://ec.europa.eu/eurostat/cache/metadata/en/sdg_11_32_esmsip2.htm" target="_blank">Eurostat Metadata – SDG 11.32: Soil sealing</a>'
