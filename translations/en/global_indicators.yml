@@ -20,7 +20,8 @@ eu_intention: Intention
 eu_methodology_characteristics: Coverage and comparability
 eu_long_objective: EU context and objectives
 eu_long_term_objective-label: Long-term objective
-metadata-footer-label: Reference metadata
+metadata-footer-label: EU referentni metapodaci
+national-methodology-footer-label: National methodology (BHAS)
 
 1-10-title: "Poverty headcount ratio at $8.30 a day (2021 PPP) (% of population) - proxy indicator"
 1-10-definition: >-
