@@ -16,12 +16,14 @@ progress_calculation_options:
 indicator_sort_order: '12-51'
 indicator_name: global_indicators.12-51-title
 source_active_1: true
-source_organisation_1: 'Agency for Statistics of Bosnia and Herzegovina (BHAS); Eurostat'
+source_organisation_1: 'BHAS'
 source_url_1: 'https://ec.europa.eu/eurostat/databrowser/view/sdg_12_51/default/table?lang=en'
 graph_titles:
   - series: SERIES.sdg_12_51
     title: SERIES.sdg_12_51
 footer_fields:
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
   - label: global_indicators.metadata-footer-label
     value: '<a href="https://ec.europa.eu/eurostat/cache/metadata/en/sdg_12_51_esmsip2.htm" target="_blank">Eurostat Metadata – SDG 12.51: Generation of waste by hazardousness</a>'
 national_indicator_definition: global_indicators.12-51-definition_national
