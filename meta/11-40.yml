@@ -16,6 +16,8 @@ source_active_1: true
 source_organisation_1: 'Ministry of Communications and Transport of Bosnia and Herzegovina (MCT BiH), Transport Community – Western Balkans Road Safety Observatory (WBRSO)'
 source_url_1: 'https://www.transport-community.org/wp-content/uploads/2026/11/TCT-Road_Safety-fatalities-and-serious-injuries-data-for-2025.pdf'
 footer_fields:
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
   - label: global_indicators.metadata-footer-label
     value: '<a href="https://ec.europa.eu/eurostat/cache/metadata/en/sdg_11_40_esmsip2.htm" target="_blank">Eurostat Metadata – SDG 11.40: Road traffic deaths, by type of roads</a>'
 graph_titles:    
