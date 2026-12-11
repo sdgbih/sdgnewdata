@@ -17,9 +17,11 @@ graph_type: line
 indicator_sort_order: '13-40'
 indicator_name: global_indicators.13-40-title
 source_active_1: true
-source_organisation_1: 'European Environment Agency (EEA)'
+source_organisation_1: 'RiskLayer – CATDAT; data provider for Eurostat: EEA'
 source_url_1: 'https://ec.europa.eu/eurostat/databrowser/view/sdg_13_40/default/table'
 footer_fields:
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
   - label: global_indicators.metadata-footer-label
     value: '<a href="https://ec.europa.eu/eurostat/cache/metadata/en/sdg_13_40_esmsip2.htm" target="_blank">Eurostat Metadata – SDG 13.40: Economic losses from weather- and climate-related extremes</a>'
 graph_titles:
