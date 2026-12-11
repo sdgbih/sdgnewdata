@@ -9,22 +9,27 @@ progress_calculation_options:
     unit: KTCO2E
     unit_column: UNIT_MEASURE
     direction: negative
-    base_year: 2017
+    base_year: 2015
     target_year: 2030
 footer_fields:
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
   - label: global_indicators.metadata-footer-label
     value: '<a href="https://ec.europa.eu/eurostat/cache/metadata/en/sdg_13_21_esmsip2.htm" target="_blank">Eurostat Metadata – SDG 13.21: Land use, land use change and forestry (LULUCF)</a>'
-  - label: global_indicators.metadata-footer-label
-    value: '<a href="https://unfccc.int/sites/default/files/resource/NIR%20Eng.pdf" target="_blank">Bosnia and Herzegovina Greenhouse Gas Inventory for the Period 2019–2022 (NIR)</a>'
 graph_type: line
 indicator_sort_order: '13-21'
 indicator_name: global_indicators.13-21-title
 source_active_1: true
-source_organisation_1: UNFCCC/EEA
-source_url_1: 'https://www.eea.europa.eu/en/europe-environment-2025/countries/bosnia-and-herzegovina/lulucf-emissions'
+source_organisation_1: 'MVTEO BiH, UNFCCC – National Inventory Report (NIR), 2019–2022'
+source_url_1: 'https://unfccc.int/sites/default/files/resource/NIR%20Eng.pdf'
+
 source_active_2: true
-source_organisation_2: 'Agency for Statistics of Bosnia and Herzegovina – Demography 2023'
-source_url_2: 'https://bhas.gov.ba/data/Publikacije/Bilteni/2024/DEM_00_2023_TB_1_BS.pdf'
+source_organisation_2: 'EEA – Bosnia and Herzegovina: LULUCF emissions'
+source_url_2: 'https://www.eea.europa.eu/en/europe-environment-2025/countries/bosnia-and-herzegovina/lulucf-emissions'
+
+source_active_3: true
+source_organisation_3: 'BHAS – Demography 2023'
+source_url_3: 'https://bhas.gov.ba/data/Publikacije/Bilteni/2024/DEM_00_2023_TB_1_BS.pdf'
 graph_titles:
   - series: SERIES.sdg_13_21
     title: SERIES.sdg_13_21
