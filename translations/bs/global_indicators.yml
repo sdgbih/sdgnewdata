@@ -1296,21 +1296,21 @@ international-metadata-footer-label: Međunarodni referentni metapodaci
   Bez opisa
 15-11-title: Šumsko područje
 15-11-definition: >-
-  Indikator mjeri udio površine pod šumom u ukupnoj površini zemlje. Podaci za ovaj indikator potiču iz Evropskih šumarskih računa (EFA) i usklađeni su s definicijom šume Organizacije za hranu i poljoprivredu Ujedinjenih nacija (FAO).
+  Indikator mjeri udio površine pod šumom u ukupnoj površini države. Njime se prati zastupljenost šumskih površina i jedan od važnih aspekata očuvanja kopnenih ekosistema u okviru Cilja održivog razvoja 15 – Očuvanje života na zemlji.
 15-11-definition_national: >-
-  Indikator prikazuje udio površine pod šumom u ukupnoj površini Bosne i Hercegovine. Podaci se preuzimaju iz statistike šumarstva Agencije za statistiku Bosne i Hercegovine (BHAS). Prikazana je površina pod šumom, bez uključivanja ostalog šumskog zemljišta.
+  Indikator mjeri udio površine pod šumom u ukupnoj površini Bosne i Hercegovine. Prikazuje zastupljenost šumskih površina u ukupnoj teritoriji države, pri čemu se u obzir uzima kategorija šuma, bez uključivanja ostalog šumskog zemljišta.
 15-11-intention: >-
-  Indikator se koristi za praćenje napretka prema Cilju održivog razvoja 15, koji se odnosi na zaštitu, obnovu i promociju održivog korištenja kopnenih ekosistema. Ovaj cilj uključen je u prioritete Evropske komisije u okviru inicijative „Očuvanje kvaliteta života: sigurnost hrane, voda i priroda“. Indikator se može smatrati istovjetnim globalnom indikatoru 15.1.1: „Šumska površina kao udio ukupne kopnene površine“.
+  Na nivou Evropske unije podaci se prikupljaju u okviru Evropskih računa šumarstva (European Forest Accounts – EFA). Definicija šume usklađena je s definicijom Organizacije za hranu i poljoprivredu Ujedinjenih nacija (FAO). Indikator se izražava kao procenat ukupne površine države.
 15-11-intention_national: >-
-  Indikator pruža informacije o udjelu površine pod šumom i promjenama tog udjela tokom vremena. Važan je za praćenje stanja šumskih resursa, očuvanje šumskih ekosistema i održivo upravljanje šumama.
+  Izvor podataka je Agencija za statistiku Bosne i Hercegovine (BHAS). Podaci o šumskim površinama dostavljaju se Organizaciji za hranu i poljoprivredu Ujedinjenih nacija (FAO) putem Globalne procjene šumskih resursa (FRA). BHAS prilagođava domaće podatke definiciji šume koju primjenjuje FAO, prema kojoj šuma obuhvata površinu veću od 0,5 hektara, s pokrivenošću krošnjama drveća većom od 10%. Indikator je izražen u procentima i predstavlja udio površine pod šumom u ukupnoj površini Bosne i Hercegovine.
 15-11-methodology: >-
-  Cilj održivog razvoja 15 usmjeren je na zaštitu, obnovu i održivo korištenje kopnenih i unutrašnjih vodenih ekosistema te planinskih područja. To uključuje održivo upravljanje šumama, zaustavljanje deforestacije, borbu protiv dezertifikacije, obnovu degradiranog zemljišta i tla, zaustavljanje gubitka biodiverziteta i zaštitu ugroženih vrsta.
+  Indikator obuhvata površine klasificirane kao šumske, u skladu s primijenjenom definicijom šume. Ne obuhvata automatski sve kategorije ostalog šumskog zemljišta. Usklađena definicija omogućava poređenje podataka među državama i praćenje promjena tokom vremena.
 15-11-methodology_national: >-
-  Prema podacima Agencije za statistiku Bosne i Hercegovine, udio površine pod šumom iznosio je 31,0% u periodu 2020–2023, dok je u 2024. godini iznosio 30,6%. To predstavlja smanjenje od 0,4 procentna poena u odnosu na period 2020–2023. Serija obuhvata samo površinu pod šumom, bez ostalog šumskog zemljišta.
+  Podaci obuhvataju udio površine pod šumom (šifra 3), dok ostalo šumsko zemljište (šifra 4) nije uključeno u izračun indikatora. U periodu od 2020. do 2023. godine udio šumskih površina iznosio je 31,0%, dok je u 2024. godini iznosio 30,6%. Smanjenje od 0,4 procentna poena ukazuje na nepovoljno kretanje ovog indikatora, što je u skladu sa prikazanim statusom napretka – Pogoršanje.
 15-11-long_term_objective: >-
-  Strategija Evropske unije za šume do 2030. godine predviđa, između ostalog, sadnju najmanje tri milijarde dodatnih stabala u EU do 2030. godine.
+  Indikator je povezan s Ciljem održivog razvoja 15, koji se odnosi na zaštitu, obnovu i održivo korištenje kopnenih ekosistema, održivo upravljanje šumama i zaustavljanje gubitka biodiverziteta. Strategija EU-a za šume do 2030. godine usmjerena je na unapređenje kvaliteta i površine šuma, njihovu zaštitu, obnovu i otpornost na klimatske promjene. Jedna od njenih inicijativa jeste sadnja najmanje tri milijarde dodatnih stabala u EU-u do 2030. godine. Ova inicijativa predstavlja širi politički cilj i nije kvantificirani cilj za vrijednost ovog indikatora.
 15-11-long_term_objective_national: >-
-  Na nivou Bosne i Hercegovine nije utvrđen poseban kvantitativni cilj za udio površine pod šumom. Dugoročni prioriteti odnose se na očuvanje šumskih resursa, zaštitu šumskih ekosistema i održivo upravljanje šumama u skladu s relevantnim strateškim dokumentima.
+  Šume predstavljaju važan prirodni resurs Bosne i Hercegovine i imaju značajnu ulogu u očuvanju biodiverziteta, zaštiti zemljišta i voda, ublažavanju klimatskih promjena i pružanju ekosistemskih usluga. Očuvanje šumskih površina i održivo upravljanje šumama važni su prioriteti u zaštiti prirodnih resursa i ostvarivanju Cilja održivog razvoja 15. Za ovaj indikator nije utvrđen jedinstven kvantificirani nacionalni cilj do 2030. godine.
 15-20-title: Zaštićena kopnena područja
 15-20-definition: >-
   Indikator mjeri površinu i udio zaštićenih kopnenih područja u ukupnoj kopnenoj površini. Obuhvata područja zaštićena na nacionalnom nivou i područja mreže Natura 2000.
