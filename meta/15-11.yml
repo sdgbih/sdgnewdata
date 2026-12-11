@@ -12,6 +12,8 @@ progress_calculation_options:
     base_year: 2020
     target_year: 2030
 footer_fields:
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
   - label: global_indicators.metadata-footer-label
     value: '<a href="https://ec.europa.eu/eurostat/cache/metadata/en/sdg_15_11_esmsip2.htm" target="_blank" rel="noopener noreferrer">Eurostat Metadata – SDG 15.11: Share of forest area</a>'
 graph_type: line
@@ -19,7 +21,6 @@ indicator_sort_order: '15-11'
 indicator_name: global_indicators.15-11-title
 source_active_1: true
 source_organisation_1: BHAS
-source_url_1: 'https://bhas.gov.ba/'
 graph_titles:
 - series: SERIES.sdg_15_11
   title: SERIES.sdg_15_11
