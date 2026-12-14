@@ -10,11 +10,11 @@ source_active_1: true
 source_organisation_1: Eurostat
 source_url_1: ''
 
-indicator_definition: global_indicators.12-21-definition
-rationale: global_indicators.12-21-intention
-methodology_characteristics: global_indicators.12-21-methodology
-long_objective: global_indicators.12-21-long_term_objective
+national_indicator_definition: global_indicators.12-21-definition
+national_rationale: global_indicators.12-21-intention
+national_methodology_characteristics: global_indicators.12-21-methodology
+national_long_objective: global_indicators.12-21-long_term_objective
 eu_indicator_definition: global_indicators.12-21-definition
 eu_rationale: global_indicators.12-21-intention
 eu_methodology_characteristics: global_indicators.12-21-methodology
-eu_long_objective:
+eu_long_objective: global_indicators.12-21-long_term_objective
