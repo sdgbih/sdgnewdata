@@ -12,7 +12,7 @@ progress_calculation_options:
     base_year: 2015
     target_year: 2030
 footer_fields:
-- label: global_indicators.national-methodology-footer-label
+  - label: global_indicators.national-methodology-footer-label
     value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
   - label: global_indicators.metadata-footer-label
     value: '<a href="https://ec.europa.eu/eurostat/cache/metadata/en/sdg_15_20_esmsip2.htm" target="_blank" rel="noopener noreferrer">Eurostat Metadata – SDG 15.20: Surface of the terrestrial protected areas</a>'
