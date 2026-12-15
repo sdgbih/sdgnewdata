@@ -1308,21 +1308,21 @@ international-metadata-footer-label: Međunarodni referentni metapodaci
   Šume su važan prirodni resurs Bosne i Hercegovine te imaju značajnu ulogu u očuvanju bioraznolikosti, zaštiti tla i voda, ublažavanju klimatskih promjena i pružanju usluga ekosustava. Očuvanje šumskih površina i održivo gospodarenje šumama važni su prioriteti u zaštiti prirodnih resursa i ostvarivanju Cilja održivog razvoja 15. Za ovaj pokazatelj nije utvrđen jedinstven kvantificirani nacionalni cilj do 2030. godine.
 15-20-title: Kopnena zaštićena područja
 15-20-definition: >-
-  Pokazatelj mjeri površinu i udio zaštićenih kopnenih područja u ukupnoj kopnenoj površini. Obuhvaća područja zaštićena na nacionalnoj razini i područja mreže Natura 2000.
+  Pokazatelj mjeri udio kopnenih zaštićenih područja u ukupnoj kopnenoj površini države. Obuhvaća područja zaštićena na temelju nacionalnih propisa i područja uključena u mrežu Natura 2000.
 15-20-definition_national: >-
-  Pokazatelj prikazuje udio teritorija Bosne i Hercegovine obuhvaćen zaštićenim kopnenim područjima, prema podacima Europske agencije za okoliš (EEA).
+  Pokazatelj mjeri udio kopnenih zaštićenih područja u ukupnoj kopnenoj površini Bosne i Hercegovine. Obuhvaća područja zaštićena na temelju domaćih propisa i područja Emerald mreže, koja za države izvan EU-a predstavlja odgovarajuću mrežu područja od posebnog interesa za zaštitu prirode i bioraznolikosti.
 15-20-intention: >-
-  Pokazatelj se koristi za praćenje napretka prema Cilju održivog razvoja 15, koji je usmjeren na zaštitu, obnovu i održivo korištenje kopnenih, unutarnjih vodnih i planinskih ekosustava. Zaštićena područja pridonose očuvanju staništa, vrsta i bioraznolikosti.
+  Podatke prikuplja i objedinjuje Europska agencija za okoliš (EEA), a Eurostat ih koristi za praćenje pokazatelja održivog razvoja. Pokazatelj se izražava kao postotak ukupne kopnene površine države.
 15-20-intention_national: >-
-  Pokazatelj pruža informacije o opsegu zaštićenih kopnenih područja i promjenama njihova udjela u ukupnom teritoriju zemlje. Važan je za praćenje zaštite bioraznolikosti, očuvanja prirodnih staništa i ostvarivanja ciljeva održivog razvoja koji se odnose na kopnene ekosustave.
+  Izvori podataka su Ministarstvo vanjske trgovine i ekonomskih odnosa Bosne i Hercegovine (MVTEO) i Europska agencija za okoliš (EEA). MVTEO koordinira prikupljanje i dostavljanje podataka EEA-i i Svjetskom centru za praćenje očuvanja pri Programu Ujedinjenih naroda za okoliš (UNEP-WCMC), odakle ih Eurostat preuzima za uključivanje Bosne i Hercegovine u europske statističke preglede. Pokazatelj se izražava kao postotak ukupne kopnene površine.
 15-20-methodology: >-
-  Pokazatelj prikazuje opseg zaštićenih kopnenih područja, uključujući područja zaštićena nacionalnim propisima i područja mreže Natura 2000. Podaci se prikupljaju i objedinjuju uz potporu Europske agencije za okoliš (EEA) i Europske komisije.
+  Pokazatelj obuhvaća kopnena područja zaštićena radi očuvanja prirode i bioraznolikosti. U državama članicama EU-a uključuje nacionalno proglašena zaštićena područja i područja mreže Natura 2000. Usklađeni pristup omogućuje usporedbu udjela zaštićenih područja među državama i praćenje promjena tijekom vremena.
 15-20-methodology_national: >-
-  Prema podacima Europske agencije za okoliš, udio zaštićenih kopnenih područja u Bosni i Hercegovini iznosio je 8,4% u 2015. godini, dok je u 2022. godini iznosio 9,0%. To predstavlja povećanje od 0,6 postotnih bodova. Podaci su prikazani prema obuhvatu i metodologiji korištenima za ovaj pokazatelj.
+  Pokazatelj obuhvaća nacionalno proglašena zaštićena područja i područja Emerald mreže. Prema dostupnoj vremenskoj seriji, udio zaštićenih kopnenih područja povećao se s 8,4% u 2015. na 9,0% u 2022. godini, što predstavlja povećanje od 0,6 postotnih bodova. Kretanje upućuje na postupno povećanje obuhvata zaštićenih područja, a portal prikazuje status napretka – Umjeren napredak. Prema nacionalnoj metodologiji, nedostatak jedinstvene, centralizirane i javno dostupne geografske baze podataka može uzrokovati kašnjenja u ažuriranju podataka nakon proglašenja novih zaštićenih područja.
 15-20-long_term_objective: >-
-  Strategija EU-a za bioraznolikost do 2030. godine predviđa zaštitu najmanje 30% kopnenih i morskih područja u Europi, uključujući nacionalno proglašena zaštićena područja i područja mreže Natura 2000.
+  Strategija EU-a za bioraznolikost do 2030. postavlja cilj da najmanje 30% kopnenih i najmanje 30% morskih područja EU-a bude obuhvaćeno pravnom zaštitom do 2030. godine. Taj cilj uključuje proširenje mreže zaštićenih područja te unapređenje njihove zaštite i upravljanja.
 15-20-long_term_objective_national: >-
-  Na razini Bosne i Hercegovine nije utvrđen jedinstven kvantitativni cilj za udio zaštićenih kopnenih područja. Dugoročni prioriteti odnose se na proširenje i unaprjeđenje sustava zaštite prirode, očuvanje bioraznolikosti i učinkovito upravljanje zaštićenim područjima u skladu s relevantnim strateškim i planskim dokumentima.
+  U skladu s Okvirom za ostvarivanje Ciljeva održivog razvoja u Bosni i Hercegovini, utvrđen je cilj povećanja udjela zaštićenih područja na 17% teritorija Bosne i Hercegovine do 2030. godine. Taj je cilj definiran u okviru prilagođenog pokazatelja održivog razvoja 15.1.2.b – Postotak zaštićenih područja. Njegovo ostvarivanje zahtijeva proširenje sustava zaštićenih područja, unapređenje upravljanja i jačanje institucionalnih kapaciteta za zaštitu prirode i bioraznolikosti.
 15-42-title: Utjecaj suše na ekosustave
 15-42-definition: >-
   Pokazatelj prikazuje površinu i udio teritorija pogođenog sušom praćenjem negativnih odstupanja u produktivnosti vegetacije na područjima s izraženim nedostatkom vlage u tlu tijekom vegetacijskog razdoblja. Obuhvaća poljoprivrednu sušu koja dovodi do smanjenja produktivnosti vegetacije zbog nedovoljnih oborina.
