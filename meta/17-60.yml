@@ -7,9 +7,11 @@ graph_type: bar
 indicator_sort_order: '17-60'
 indicator_name: global_indicators.17-60-title
 source_active_1: true
-source_organisation_1: RAK, BHAS
+source_organisation_1: ITU BIH, BHAS
 source_url_1:
 footer_fields:
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
   - label: global_indicators.metadata-footer-label
     value: '<a href="https://ec.europa.eu/eurostat/cache/metadata/en/sdg_17_60_esmsip2.htm" target="_blank">Eurostat Metadata Report (sdg_17_60)</a>'
 graph_titles:
