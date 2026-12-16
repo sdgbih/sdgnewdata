@@ -7,9 +7,11 @@ graph_type: line
 indicator_sort_order: '17-10'
 indicator_name: global_indicators.17-10-title
 source_active_1: true
-source_organisation_1: World Bank
+source_organisation_1: World Bank (based on OECD/DAC data)
 source_url_1: 'https://data.worldbank.org/indicator/DT.ODA.ODAT.GN.ZS?locations=BA'
 footer_fields:
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
   - label: global_indicators.metadata-footer-label
     value: '<a href="https://databank.worldbank.org/metadataglossary/world-development-indicators/series/DT.ODA.ODAT.GN.ZS" target="_blank">World Bank Metadata – Net ODA received (% of GNI)</a>'
 graph_titles:
