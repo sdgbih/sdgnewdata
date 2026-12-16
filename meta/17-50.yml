@@ -15,8 +15,10 @@ indicator_sort_order: '17-50'
 indicator_name: global_indicators.17-50-title
 source_active_1: true
 source_organisation_1: BHAS
-source_url_1: 'https://bhas.gov.ba/data/Publikacije/Saopstenja/2025/ENV_24_2023_Y1_1_BS.pdf'
+source_url_1: 'bhas.gov.ba/data/Publikacije/Saopstenja/2026/ENV_24_2024_Y1_1_SR.pdf'
 footer_fields:
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
   - label: global_indicators.metadata-footer-label
     value: '<a href="https://ec.europa.eu/eurostat/cache/metadata/en/sdg_17_50_esmsip2.htm" target="_blank" rel="noopener noreferrer">Eurostat Metadata Report (sdg_17_50)</a>'
 graph_titles:
