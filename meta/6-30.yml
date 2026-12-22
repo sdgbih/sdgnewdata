@@ -14,9 +14,11 @@ indicator_sort_order: '06-30'
 indicator_name: global_indicators.6-30-title
 source_active_1: true
 source_organisation_1: MVTEO BIH
-source_url_1: 'https://unstats.un.org/sdgs/indicators/database/'
+source_url_1: 'https://unstats.un.org/sdgs/dataportal/database'
 footer_fields:
-  - label: global_indicators.metadata-footer-label
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
+  - label: global_indicators.international-metadata-footer-label
     value: '<a href="https://unstats.un.org/sdgs/metadata/files/Metadata-06-03-02.pdf">Metadata</a>'
 graph_titles:
 - series: SERIES.sdg_06_30
