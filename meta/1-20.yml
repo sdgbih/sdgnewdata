@@ -10,8 +10,8 @@ source_active_1: true
 source_organisation_1: World Bank, Poverty and Inequality Platform
 source_url_1: 'https://databank.worldbank.org/source/world-development-indicators#'
 footer_fields:
-  - label: global_indicators.metadata-footer-label
-    value : '<a href="https://databank.worldbank.org/source/world-development-indicators">Metadata</a>'
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
 graph_titles:
 - series: SERIES.sdg_01_20
   title: SERIES.sdg_01_20
