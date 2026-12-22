@@ -15,7 +15,9 @@ source_active_1: true
 source_organisation_1: ALMBiH, WHO
 source_url_1: 'https://iris.who.int/server/api/core/bitstreams/4cedbc06-2475-463b-9d0d-a06452bc6369/content'
 footer_fields:
-  - label: global_indicators.metadata-footer-label
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
+  - label: global_indicators.international-metadata-footer-label
     value: '<a href="https://iris.who.int/server/api/core/bitstreams/4cedbc06-2475-463b-9d0d-a06452bc6369/content">WHO metadata link</a>'
 graph_titles:
 - series: SERIES.sdg_03_70
