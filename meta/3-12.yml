@@ -18,7 +18,9 @@ source_active_1: true
 source_organisation_1: BHAS, WHO 
 source_url_1: 'https://data.who.int/countries/070'
 footer_fields:
-  - label: global_indicators.metadata-footer-label
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
+  - label: global_indicators.international-metadata-footer-label
     value: '<a href="https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates/ghe-life-expectancy-and-healthy-life-expectancy">WHO Life Expectancy Data</a>'
 graph_titles:
 - series: SERIES.sdg_03_12
