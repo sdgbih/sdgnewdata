@@ -9,6 +9,9 @@ indicator_name: global_indicators.1-50-title
 source_active_1: true
 source_organisation_1: OSF WB
 source_url_1: 'https://osfwb.org/wp-content/uploads/2025/07/Housing-Policy-Paper-to-increase-affordability_AF_final.pdf'
+footer_fields:
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
 graph_titles:
 - series: SERIES.sdg_01_50
   title: SERIES.sdg_01_50
