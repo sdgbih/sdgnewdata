@@ -22,6 +22,8 @@ source_active_1: true
 source_organisation_1: MOFTER, EEA
 source_url_1: 'https://www.eea.europa.eu/en/europe-environment-2025/countries/bosnia-and-herzegovina/area-under-organic-farming'
 footer_fields:
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
   - label: global_indicators.metadata-footer-label
     value: '<a href="https://www.eea.europa.eu/en/europe-environment-2025/countries/bosnia-and-herzegovina/area-under-organic-farming?activeTab=8a280073-bf94-4717-b3e2-1374b57ca99d">EEA Metadata Report</a>'
 graph_titles:
