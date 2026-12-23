@@ -19,7 +19,15 @@ indicator_sort_order: '09-30'
 indicator_name: global_indicators.9-30-title
 source_active_1: true
 source_organisation_1: BHAS
-source_url_1: 'https://ec.europa.eu/eurostat/databrowser/view/sdg_09_30/default/table'
+source_url_1: ''
+source_active_2: true
+source_organisation_2: Eurostat
+source_url_2: 'https://ec.europa.eu/eurostat/databrowser/view/sdg_09_30/default/table'
+footer_fields:
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
+  - label: global_indicators.metadata-footer-label
+    value: '<a href="https://ec.europa.eu/eurostat/cache/metadata/en/sdg_09_30_esmsip2.htm">Metadata</a>'
 graph_titles:
   - series: SERIES.sdg_09_30
     title: SERIES.sdg_09_30
