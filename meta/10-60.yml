@@ -17,6 +17,8 @@ source_organisation_2: 'BHAS – Demography 2025'
 source_url_2: 'https://bhas.gov.ba/data/Publikacije/Bilteni/2026/DEM_00_2025_TB_1_BS.pdf'
 
 footer_fields:
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
   - label: global_indicators.metadata-footer-label
     value: '<a href="https://ec.europa.eu/eurostat/cache/metadata/en/sdg_10_60_esmsip2.htm" target="_blank">Eurostat Metadata – SDG 10.60: Asylum applications by state of procedure</a>'
 
