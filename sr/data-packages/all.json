@@ -3,56 +3,8 @@
   "title": "All indicators",
   "resources": [
     {
-      "path": "17-31/data.csv",
-      "name": "17-31",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "17-31"
-    },
-    {
-      "path": "15-61/data.csv",
-      "name": "15-61",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "15-61"
-    },
-    {
-      "path": "12-51/data.csv",
-      "name": "12-51",
+      "path": "10-10/data.csv",
+      "name": "10-10",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -70,164 +22,23 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Настанак отпада према опасности",
+                "БДП по глави становника прилагођен куповној моћи",
                 ""
               ]
             },
             "title": "SDG Варијабле"
           },
           {
-            "name": "HAZARD_WASTE",
+            "name": "INDIC_PPP",
             "type": "string",
             "constraints": {
               "enum": [
-                "Опасни и неопасни отпад, укупно",
-                "Опасни отпад",
-                "Неопасни отпад",
+                "Реални расходи по глави становника (у PPS_EU27_2020)",
+                "Индекси обима реалних расхода по глави становника (у PPS_EU27_2020=100)",
                 ""
               ]
             },
-            "title": "Класа опасног отпада"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Килограми по глави становника",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "integer",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Настанак отпада према опасности"
-    },
-    {
-      "path": "3-12/data.csv",
-      "name": "3-12",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Очекивани животни вијек у добром здрављу на основу самопроцјене здравственог стања",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "SEX",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Оба пола",
-                "Мушкарци",
-                "Жене",
-                ""
-              ]
-            },
-            "title": "Пол"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Година",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Очекивани животни вијек у добром здрављу - замјенски индикатор"
-    },
-    {
-      "path": "4-20/data.csv",
-      "name": "4-20",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Високо образовање према полу, особе старости од 25 до 34 године са високошколском дипломом",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "EDUCATION_LEV",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Високо образовање (нивои 5-8)",
-                ""
-              ]
-            },
-            "title": "Ниво образовања"
-          },
-          {
-            "name": "SEX",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Оба пола",
-                "Мушкарци",
-                "Жене",
-                ""
-              ]
-            },
-            "title": "Пол"
-          },
-          {
-            "name": "AGE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "од 25 до 34 године",
-                ""
-              ]
-            },
-            "title": "Године"
+            "title": "Индикатор паритета куповне моћи"
           },
           {
             "name": "UNIT_MEASURE",
@@ -247,11 +58,83 @@
           }
         ]
       },
-      "title": "Високо образовање према полу"
+      "title": "БДП по глави становника прилагођен куповној моћи"
     },
     {
-      "path": "17-50/data.csv",
-      "name": "17-50",
+      "path": "6-50/data.csv",
+      "name": "6-50",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Фосфат у ријекама"
+    },
+    {
+      "path": "6-40/data.csv",
+      "name": "6-40",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Нитрати у подземним водама"
+    },
+    {
+      "path": "12-10/data.csv",
+      "name": "12-10",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "12-10"
+    },
+    {
+      "path": "4-31/data.csv",
+      "name": "4-31",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -269,7 +152,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Удио еколошких пореза у укупним пореским приходима",
+                "Учешће у образовању у раном дјетињству по полу (дјеца узраста 3 године и више)",
                 ""
               ]
             },
@@ -280,7 +163,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Проценат од укупних прихода од пореза и социјалних доприноса (искључујући импутиране социјалне доприносе)",
+                "Проценат",
                 ""
               ]
             },
@@ -293,31 +176,7 @@
           }
         ]
       },
-      "title": "Удио еколошких пореза у укупним пореским приходима"
-    },
-    {
-      "path": "13-31/data.csv",
-      "name": "13-31",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "13-31"
+      "title": "Учешће у образовању у раном дјетињству по полу (дјеца узраста 3 године и више)"
     },
     {
       "path": "9-30/data.csv",
@@ -392,257 +251,6 @@
       "title": "Особље за истраживање и развој"
     },
     {
-      "path": "5-20/data.csv",
-      "name": "5-20",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "5-20"
-    },
-    {
-      "path": "3-20/data.csv",
-      "name": "3-20",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "3-20"
-    },
-    {
-      "path": "3-60/data.csv",
-      "name": "3-60",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "3-60"
-    },
-    {
-      "path": "4-60/data.csv",
-      "name": "4-60",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Учешће одраслих у учењу у посљедње четири недеље по полу",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "SEX",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Оба пола",
-                "Мушкарци",
-                "Жене",
-                ""
-              ]
-            },
-            "title": "Пол"
-          },
-          {
-            "name": "AGE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "од 25 до 64 године",
-                ""
-              ]
-            },
-            "title": "Године"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проценат",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Учешће одраслих у учењу по полу"
-    },
-    {
-      "path": "9-10/data.csv",
-      "name": "9-10",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Бруто домаћа потрошња за истраживање и развој по секторима",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "SECTPERF",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Сви сектори",
-                "Сектор предузећа",
-                "Владини сектор",
-                "Сектор високог образовања",
-                "Приватни непрофитни сектор",
-                ""
-              ]
-            },
-            "title": "Сектор учинка"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проценат бруто домаћег производа (БДП)",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Бруто домаћа потрошња за истраживање и развој"
-    },
-    {
-      "path": "11-20/data.csv",
-      "name": "11-20",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "11-20"
-    },
-    {
-      "path": "3-42/data.csv",
-      "name": "3-42",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "3-42"
-    },
-    {
       "path": "5-50/data.csv",
       "name": "5-50",
       "profile": "tabular-data-resource",
@@ -712,8 +320,8 @@
       "title": "Мjеста која жене заузимају у националним парламентима и владама"
     },
     {
-      "path": "11-52/data.csv",
-      "name": "11-52",
+      "path": "2-40/data.csv",
+      "name": "2-40",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -731,66 +339,29 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Преране смртности због изложености финим честицама (PM2,5)",
+                "Површина под органском пољопривредом",
                 ""
               ]
             },
             "title": "SDG Варијабле"
           },
           {
-            "name": "UNIT_MEASURE",
+            "name": "AGPRDMET",
             "type": "string",
             "constraints": {
               "enum": [
-                "Број",
-                "Стопа",
+                "Укупне сертификоване површине и површине у прелазном периоду на органску производњу",
                 ""
               ]
             },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "integer",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Преране смрти због изложености финим честицама (PM2.5)"
-    },
-    {
-      "path": "1-50/data.csv",
-      "name": "1-50",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Приступачно становање - замјенски индикатор",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
+            "title": "Методе пољопривредне производње"
           },
           {
             "name": "UNIT_MEASURE",
             "type": "string",
             "constraints": {
               "enum": [
-                "Однос цjене и прихода",
-                "Индекс приступачности",
+                "Удио у укупној коришћеној пољопривредној површини",
                 ""
               ]
             },
@@ -803,92 +374,11 @@
           }
         ]
       },
-      "title": "Приступачно становање - замјенски индикатор"
+      "title": "Површина под органском пољопривредом"
     },
     {
-      "path": "5-40/data.csv",
-      "name": "5-40",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Лица ван радне снаге због обавеза бриге о другима по полу",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "Reason",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Брига о одраслима са инвалидитетом или дјеци",
-                ""
-              ]
-            },
-            "title": "Разлог"
-          },
-          {
-            "name": "AGE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "од 20 до 64 године",
-                ""
-              ]
-            },
-            "title": "Године"
-          },
-          {
-            "name": "SEX",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Оба пола",
-                "Жене",
-                ""
-              ]
-            },
-            "title": "Пол"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проценат укупног становништва",
-                "Проценат становништва ван радне снаге која жели да ради",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Лица ван радне снаге због обавеза бриге о другима по полу"
-    },
-    {
-      "path": "1-40/data.csv",
-      "name": "1-40",
+      "path": "14-30/data.csv",
+      "name": "14-30",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -908,11 +398,11 @@
           }
         ]
       },
-      "title": "1-40"
+      "title": "14-30"
     },
     {
-      "path": "4-10/data.csv",
-      "name": "4-10",
+      "path": "7-40/data.csv",
+      "name": "7-40",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -930,46 +420,142 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Рано напуштање образовања и обуке по полу",
+                "Удио обновљиве енергије у укупној коначној потрошњи енергије",
                 ""
               ]
             },
             "title": "SDG Варијабле"
           },
           {
-            "name": "Labour_force_and_employment_status",
+            "name": "UNIT_MEASURE",
             "type": "string",
             "constraints": {
               "enum": [
-                "Становништво",
+                "Проценат",
                 ""
               ]
             },
-            "title": "Радна снага и статус запослености"
+            "title": "Мјерна јединица"
           },
           {
-            "name": "SEX",
+            "name": "Energy_balance",
             "type": "string",
             "constraints": {
               "enum": [
-                "Оба пола",
-                "Мушкарци",
-                "Жене",
+                "Обновљива енергија, укупно",
+                "Обновљива енергија, транспорт",
+                "Обновљива енергија, електрична енергија",
+                "Обновљива енергија, гријање и хлађење",
                 ""
               ]
             },
-            "title": "Пол"
+            "title": "Енергетски биланс"
           },
           {
-            "name": "AGE",
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Удио обновљиве енергије у укупној коначној потрошњи енергије"
+    },
+    {
+      "path": "7-10/data.csv",
+      "name": "7-10",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
             "type": "string",
             "constraints": {
               "enum": [
-                "од 18 до 24 године",
+                "Примарна потрошња енергије",
                 ""
               ]
             },
-            "title": "Године"
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Милион тона еквивалента nafte",
+                "Тоне еквивалента нафте (TOE) по глави становника",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Примарна потрошња енергије"
+    },
+    {
+      "path": "15-50/data.csv",
+      "name": "15-50",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "15-50"
+    },
+    {
+      "path": "1-20/data.csv",
+      "name": "1-20",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Јаз сиромаштва на 8,30 USD дневно (ПКМ за 2021. годину) (%) - замјенски индикатор",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
           },
           {
             "name": "UNIT_MEASURE",
@@ -989,11 +575,72 @@
           }
         ]
       },
-      "title": "Рано напуштање образовања и обуке по полу"
+      "title": "Јаз сиромаштва на 8,30 USD дневно (ПКМ за 2021. годину) (%) – замјенски индикатор"
     },
     {
-      "path": "14-60/data.csv",
-      "name": "14-60",
+      "path": "9-10/data.csv",
+      "name": "9-10",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Бруто домаћа потрошња за истраживање и развој по секторима",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "SECTPERF",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Сви сектори",
+                "Сектор предузећа",
+                "Владини сектор",
+                "Сектор високог образовања",
+                "Приватни непрофитни сектор",
+                ""
+              ]
+            },
+            "title": "Сектор учинка"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Проценат бруто домаћег производа (БДП)",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Бруто домаћа потрошња за истраживање и развој"
+    },
+    {
+      "path": "1-31/data.csv",
+      "name": "1-31",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -1013,7 +660,7 @@
           }
         ]
       },
-      "title": "14-60"
+      "title": "1-31"
     },
     {
       "path": "11-40/data.csv",
@@ -1062,8 +709,8 @@
       "title": "Смртни случајеви у друмском саобраћају"
     },
     {
-      "path": "10-60/data.csv",
-      "name": "10-60",
+      "path": "2-60/data.csv",
+      "name": "2-60",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -1081,30 +728,18 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Захтjеви за азил",
+                "Емисије амонијака из пољопривреде",
                 ""
               ]
             },
             "title": "SDG Варијабле"
           },
           {
-            "name": "APPLICANT",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Подносилац који први пут подноси захтјев",
-                "Позитивна првостепена одлука",
-                ""
-              ]
-            },
-            "title": "Врста подносиоца"
-          },
-          {
             "name": "UNIT_MEASURE",
             "type": "string",
             "constraints": {
               "enum": [
-                "На милион становника",
+                "OOOт",
                 ""
               ]
             },
@@ -1112,16 +747,16 @@
           },
           {
             "name": "Value",
-            "type": "integer",
+            "type": "number",
             "title": "Вриједност"
           }
         ]
       },
-      "title": "Захтjеви за азил"
+      "title": "Емисије амонијака из пољопривреде"
     },
     {
-      "path": "12-61/data.csv",
-      "name": "12-61",
+      "path": "16-20/data.csv",
+      "name": "16-20",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -1141,7 +776,322 @@
           }
         ]
       },
-      "title": "12-61"
+      "title": "16-20"
+    },
+    {
+      "path": "7-11/data.csv",
+      "name": "7-11",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Финална потрошња енергије",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Милион тона еквивалента nafte",
+                "Тоне еквивалента нафте (TOE) по глави становника",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Финална потрошња енергије"
+    },
+    {
+      "path": "5-61/data.csv",
+      "name": "5-61",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Позиције које заузимају жене на вишим руководећим позицијама",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "PROF_POS",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Неизвршни директори",
+                "Неизвршни и извршни директори",
+                ""
+              ]
+            },
+            "title": "Професионална позиција"
+          },
+          {
+            "name": "SEX",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Жене",
+                ""
+              ]
+            },
+            "title": "Пол"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Проценат",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Позиције које заузимају жене на вишим руководећим позицијама"
+    },
+    {
+      "path": "3-20/data.csv",
+      "name": "3-20",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "3-20"
+    },
+    {
+      "path": "1-10/data.csv",
+      "name": "1-10",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Стопа сиромаштва према прагу од 8,30 USD дневно (ПКМ за 2021. годину) (% становништва) - замјенски индикатор",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Проценат укупног становништва",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Стопа сиромаштва према прагу од 8,30 USD дневно (ПКМ за 2021. годину) (% становништва) - замјенски индикатор"
+    },
+    {
+      "path": "10-20/data.csv",
+      "name": "10-20",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "10-20"
+    },
+    {
+      "path": "3-12/data.csv",
+      "name": "3-12",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Очекивани животни вијек у добром здрављу на основу самопроцјене здравственог стања",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "SEX",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Оба пола",
+                "Мушкарци",
+                "Жене",
+                ""
+              ]
+            },
+            "title": "Пол"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Година",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Очекивани животни вијек у добром здрављу - замјенски индикатор"
+    },
+    {
+      "path": "12-41/data.csv",
+      "name": "12-41",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Степен кружне употребе материјала",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Проценат",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "12-41"
     },
     {
       "path": "16-70/data.csv",
@@ -1203,32 +1153,8 @@
       "title": "Жртве трговине људима по полу"
     },
     {
-      "path": "6-50/data.csv",
-      "name": "6-50",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Фосфат у ријекама"
-    },
-    {
-      "path": "15-11/data.csv",
-      "name": "15-11",
+      "path": "7-30/data.csv",
+      "name": "7-30",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -1246,7 +1172,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Шумска површина",
+                "Енергетска продуктивност",
                 ""
               ]
             },
@@ -1257,7 +1183,8 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Проценат",
+                "Евро по килограму еквивалента нафте (KGOE)",
+                "Стандард куповне моћи (PPS) по килограму еквивалента нафте",
                 ""
               ]
             },
@@ -1270,962 +1197,7 @@
           }
         ]
       },
-      "title": "Шумска површина"
-    },
-    {
-      "path": "6-20/data.csv",
-      "name": "6-20",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Становништво повезано на најмање секундарни третман отпадних вода",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "WW_TP",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Пречишћавање градских, независних и других отпадних вода - најмање секундарни третман",
-                ""
-              ]
-            },
-            "title": "Постројења за пречишћавање отпадних вода"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проценат",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Становништво повезано на најмање секундарни третман отпадних вода"
-    },
-    {
-      "path": "17-20/data.csv",
-      "name": "17-20",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "17-20"
-    },
-    {
-      "path": "2-53/data.csv",
-      "name": "2-53",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "2-53"
-    },
-    {
-      "path": "10-10/data.csv",
-      "name": "10-10",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "БДП по глави становника прилагођен куповној моћи",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "INDIC_PPP",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Реални расходи по глави становника (у PPS_EU27_2020)",
-                "Индекси обима реалних расхода по глави становника (у PPS_EU27_2020=100)",
-                ""
-              ]
-            },
-            "title": "Индикатор паритета куповне моћи"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проценат",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "БДП по глави становника прилагођен куповној моћи"
-    },
-    {
-      "path": "4-40/data.csv",
-      "name": "4-40",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Петнаестогодишњаци са слабим успјехом  у читању, математици или природним наукама",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "EDUCATIONAL_AREA",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Читање",
-                "Математика",
-                "Природне науке",
-                ""
-              ]
-            },
-            "title": "ОБЛАСТ ОБРАЗОВАЊА"
-          },
-          {
-            "name": "SEX",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Оба пола",
-                ""
-              ]
-            },
-            "title": "Пол"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проценат укупног становништва",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Петнаестогодишњаци са слабим успјехом у читању, математици или природним наукама"
-    },
-    {
-      "path": "15-42/data.csv",
-      "name": "15-42",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Утицај суше на екосистеме",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "STATINFO",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Годишња вриједност",
-                "Десетогодишњи просjек",
-                ""
-              ]
-            },
-            "title": "Статистичке информације"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Квадратних километара",
-                "Проценат",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Утицај суше на екосистеме"
-    },
-    {
-      "path": "2-60/data.csv",
-      "name": "2-60",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Емисије амонијака из пољопривреде",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "OOOт",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Емисије амонијака из пољопривреде"
-    },
-    {
-      "path": "1-31/data.csv",
-      "name": "1-31",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "1-31"
-    },
-    {
-      "path": "13-70/data.csv",
-      "name": "13-70",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "13-70"
-    },
-    {
-      "path": "1-20/data.csv",
-      "name": "1-20",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Јаз сиромаштва на 8,30 USD дневно (ПКМ за 2021. годину) (%) - замјенски индикатор",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проценат",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Јаз сиромаштва на 8,30 USD дневно (ПКМ за 2021. годину) (%) – замјенски индикатор"
-    },
-    {
-      "path": "7-60/data.csv",
-      "name": "7-60",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Популација која није у могућности да обезбиједи адекватно загријaвање дома"
-    },
-    {
-      "path": "11-11/data.csv",
-      "name": "11-11",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "11-11"
-    },
-    {
-      "path": "4-31/data.csv",
-      "name": "4-31",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Учешће у образовању у раном дјетињству по полу (дјеца узраста 3 године и више)",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проценат",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Учешће у образовању у раном дјетињству по полу (дјеца узраста 3 године и више)"
-    },
-    {
-      "path": "11-60/data.csv",
-      "name": "11-60",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Стопа рециклирања комуналног отпада",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проценат",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Стопа рециклирања комуналног отпада"
-    },
-    {
-      "path": "6-30/data.csv",
-      "name": "6-30",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Удио водних тијела са добром квалитетом површинских и подземних вода - замјенски индикатор",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проценат",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Удио водних тијела са добром квалитетом површинских и подземних вода - замјенски индикатор"
-    },
-    {
-      "path": "16-40/data.csv",
-      "name": "16-40",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "16-40"
-    },
-    {
-      "path": "10-41/data.csv",
-      "name": "10-41",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Џинијев индекс - замјенски индикатор",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проценат",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Џини индекс - замјенски индикатор"
-    },
-    {
-      "path": "12-21/data.csv",
-      "name": "12-21",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "12-21"
-    },
-    {
-      "path": "17-10/data.csv",
-      "name": "17-10",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Нето примљена ODA (% БНД-а)",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "PARTNER",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Примаоци службене развојне помоћи (ОДА) од Одбора за развојну помоћ (ДАЦ)",
-                ""
-              ]
-            },
-            "title": "Геополитички субјект (партнер)"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проценат бруто националног дохотка (БНД)",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Службена развојна помоћ као удио у бруто националном дохотку"
-    },
-    {
-      "path": "12-31/data.csv",
-      "name": "12-31",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "12-31"
-    },
-    {
-      "path": "17-60/data.csv",
-      "name": "17-60",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Покривеност брзим интернетом према врсти подручја",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "URBANISATION",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Сва подручја",
-                ""
-              ]
-            },
-            "title": "Степен урбанизације"
-          },
-          {
-            "name": "INET_TEC",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Фиксне мреже веома великог капацитета (VHCN)",
-                ""
-              ]
-            },
-            "title": "Интернет технологије"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проценат домаћинстава",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Покривеност брзим интернетом према врсти подручја"
-    },
-    {
-      "path": "9-50/data.csv",
-      "name": "9-50",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "9-50"
-    },
-    {
-      "path": "3-70/data.csv",
-      "name": "3-70",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Потрошња антибиотика у заједници и болничком сектору – дефинисане дневне дозе (ДДД) дневно",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Дефинисане дневне дозе (DDD) на хиљаду становника дневно",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Потрошња антибиотика у заједници и болничком сектору – дефинисане дневне дозе (ДДД) дневно"
-    },
-    {
-      "path": "9-70/data.csv",
-      "name": "9-70",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "9-70"
+      "title": "Енергетска продуктивност"
     },
     {
       "path": "4-70/data.csv",
@@ -2309,30 +1281,6 @@
       "title": "Удио појединаца који посједују барем основне дигиталне вјештине, по полу"
     },
     {
-      "path": "10-30/data.csv",
-      "name": "10-30",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "10-30"
-    },
-    {
       "path": "17-40/data.csv",
       "name": "17-40",
       "profile": "tabular-data-resource",
@@ -2380,8 +1328,8 @@
       "title": "Бруто дуг опште државе"
     },
     {
-      "path": "14-21/data.csv",
-      "name": "14-21",
+      "path": "13-31/data.csv",
+      "name": "13-31",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -2401,59 +1349,11 @@
           }
         ]
       },
-      "title": "14-21"
+      "title": "13-31"
     },
     {
-      "path": "10-20/data.csv",
-      "name": "10-20",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "10-20"
-    },
-    {
-      "path": "10-50/data.csv",
-      "name": "10-50",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "10-50"
-    },
-    {
-      "path": "2-30/data.csv",
-      "name": "2-30",
+      "path": "10-60/data.csv",
+      "name": "10-60",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -2471,18 +1371,30 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Издвајања из државног буџета за истраживање и развој у области пољопривреде",
+                "Захтjеви за азил",
                 ""
               ]
             },
             "title": "SDG Варијабле"
           },
           {
+            "name": "APPLICANT",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Подносилац који први пут подноси захтјев",
+                "Позитивна првостепена одлука",
+                ""
+              ]
+            },
+            "title": "Врста подносиоца"
+          },
+          {
             "name": "UNIT_MEASURE",
             "type": "string",
             "constraints": {
               "enum": [
-                "Милион евра",
+                "На милион становника",
                 ""
               ]
             },
@@ -2490,16 +1402,16 @@
           },
           {
             "name": "Value",
-            "type": "number",
+            "type": "integer",
             "title": "Вриједност"
           }
         ]
       },
-      "title": "Издвајања из државног буџета за истраживање и развој у области пољопривреде"
+      "title": "Захтjеви за азил"
     },
     {
-      "path": "2-40/data.csv",
-      "name": "2-40",
+      "path": "12-21/data.csv",
+      "name": "12-21",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -2513,46 +1425,13 @@
             "title": "Година"
           },
           {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Површина под органском пољопривредом",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "AGPRDMET",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Укупне сертификоване површине и површине у прелазном периоду на органску производњу",
-                ""
-              ]
-            },
-            "title": "Методе пољопривредне производње"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Удио у укупној коришћеној пољопривредној површини",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
             "name": "Value",
             "type": "number",
             "title": "Вриједност"
           }
         ]
       },
-      "title": "Површина под органском пољопривредом"
+      "title": "12-21"
     },
     {
       "path": "13-40/data.csv",
@@ -2614,8 +1493,8 @@
       "title": "Економски губици због екстремних временских услова и климе"
     },
     {
-      "path": "7-40/data.csv",
-      "name": "7-40",
+      "path": "12-51/data.csv",
+      "name": "12-51",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -2633,49 +1512,48 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Удио обновљиве енергије у укупној коначној потрошњи енергије",
+                "Настанак отпада према опасности",
                 ""
               ]
             },
             "title": "SDG Варијабле"
           },
           {
+            "name": "HAZARD_WASTE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Опасни и неопасни отпад, укупно",
+                "Опасни отпад",
+                "Неопасни отпад",
+                ""
+              ]
+            },
+            "title": "Класа опасног отпада"
+          },
+          {
             "name": "UNIT_MEASURE",
             "type": "string",
             "constraints": {
               "enum": [
-                "Проценат",
+                "Килограми по глави становника",
                 ""
               ]
             },
             "title": "Мјерна јединица"
           },
           {
-            "name": "Energy_balance",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Обновљива енергија, укупно",
-                "Обновљива енергија, транспорт",
-                "Обновљива енергија, електрична енергија",
-                "Обновљива енергија, гријање и хлађење",
-                ""
-              ]
-            },
-            "title": "Енергетски биланс"
-          },
-          {
             "name": "Value",
-            "type": "number",
+            "type": "integer",
             "title": "Вриједност"
           }
         ]
       },
-      "title": "Удио обновљиве енергије у укупној коначној потрошњи енергије"
+      "title": "Настанак отпада према опасности"
     },
     {
-      "path": "14-50/data.csv",
-      "name": "14-50",
+      "path": "2-20/data.csv",
+      "name": "2-20",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -2695,7 +1573,324 @@
           }
         ]
       },
-      "title": "14-50"
+      "title": "2-20"
+    },
+    {
+      "path": "2-53/data.csv",
+      "name": "2-53",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "2-53"
+    },
+    {
+      "path": "10-50/data.csv",
+      "name": "10-50",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "10-50"
+    },
+    {
+      "path": "9-70/data.csv",
+      "name": "9-70",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "9-70"
+    },
+    {
+      "path": "2-30/data.csv",
+      "name": "2-30",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Издвајања из државног буџета за истраживање и развој у области пољопривреде",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Милион евра",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Издвајања из државног буџета за истраживање и развој у области пољопривреде"
+    },
+    {
+      "path": "3-30/data.csv",
+      "name": "3-30",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Преваленција пушења према полу",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "AGE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "15 година и више",
+                ""
+              ]
+            },
+            "title": "Године"
+          },
+          {
+            "name": "SEX",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Оба пола",
+                "Мушкарци",
+                "Жене",
+                ""
+              ]
+            },
+            "title": "Пол"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Проценат укупног становништва",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Преваленција пушења према полу"
+    },
+    {
+      "path": "14-10/data.csv",
+      "name": "14-10",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "14-10"
+    },
+    {
+      "path": "9-60/data.csv",
+      "name": "9-60",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "9-60"
+    },
+    {
+      "path": "17-10/data.csv",
+      "name": "17-10",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Нето примљена ODA (% БНД-а)",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "PARTNER",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Примаоци службене развојне помоћи (ОДА) од Одбора за развојну помоћ (ДАЦ)",
+                ""
+              ]
+            },
+            "title": "Геополитички субјект (партнер)"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Проценат бруто националног дохотка (БНД)",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Службена развојна помоћ као удио у бруто националном дохотку"
+    },
+    {
+      "path": "12-61/data.csv",
+      "name": "12-61",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "12-61"
     },
     {
       "path": "7-20/data.csv",
@@ -2744,6 +1939,711 @@
       "title": "Коначна потрошња енергије у домаћинствима по глави становника"
     },
     {
+      "path": "15-60/data.csv",
+      "name": "15-60",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "15-60"
+    },
+    {
+      "path": "11-60/data.csv",
+      "name": "11-60",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Стопа рециклирања комуналног отпада",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Проценат",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Стопа рециклирања комуналног отпада"
+    },
+    {
+      "path": "8-20/data.csv",
+      "name": "8-20",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Млади који нису запослени и нису у образовању или обуци",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "SEX",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Оба пола",
+                "Мушкарци",
+                "Жене",
+                ""
+              ]
+            },
+            "title": "Пол"
+          },
+          {
+            "name": "AGE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Од 15 до 29 година",
+                ""
+              ]
+            },
+            "title": "Године"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Проценат укупног становништва",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Млади који нису запослени и нису у образовању или обуци"
+    },
+    {
+      "path": "8-10/data.csv",
+      "name": "8-10",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Реални БДП по глави становника",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Ланчано повезани обими (2020), евро по глави становника",
+                "Ланчано повезани обими, процентуална промјена у относу на претходни период, по глави становника",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Реални БДП по глави становника"
+    },
+    {
+      "path": "14-21/data.csv",
+      "name": "14-21",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "14-21"
+    },
+    {
+      "path": "6-70/data.csv",
+      "name": "6-70",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Пестициди у ријекама"
+    },
+    {
+      "path": "17-20/data.csv",
+      "name": "17-20",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "17-20"
+    },
+    {
+      "path": "4-60/data.csv",
+      "name": "4-60",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Учешће одраслих у учењу у посљедње четири недеље по полу",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "SEX",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Оба пола",
+                "Мушкарци",
+                "Жене",
+                ""
+              ]
+            },
+            "title": "Пол"
+          },
+          {
+            "name": "AGE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "од 25 до 64 године",
+                ""
+              ]
+            },
+            "title": "Године"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Проценат",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Учешће одраслих у учењу по полу"
+    },
+    {
+      "path": "8-60/data.csv",
+      "name": "8-60",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Смртоносне несреће на раду на 100 000 радника",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "SEX",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Оба пола",
+                ""
+              ]
+            },
+            "title": "Пол"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Стопа на 100.000 запослених лица",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Смртоноснe несрећe на раду на 100 000 радника"
+    },
+    {
+      "path": "16-40/data.csv",
+      "name": "16-40",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "16-40"
+    },
+    {
+      "path": "11-52/data.csv",
+      "name": "11-52",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Преране смртности због изложености финим честицама (PM2,5)",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Број",
+                "Стопа",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "integer",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Преране смрти због изложености финим честицама (PM2.5)"
+    },
+    {
+      "path": "5-20/data.csv",
+      "name": "5-20",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "5-20"
+    },
+    {
+      "path": "1-50/data.csv",
+      "name": "1-50",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Приступачно становање - замјенски индикатор",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Однос цjене и прихода",
+                "Индекс приступачности",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Приступачно становање - замјенски индикатор"
+    },
+    {
+      "path": "15-61/data.csv",
+      "name": "15-61",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "15-61"
+    },
+    {
+      "path": "10-30/data.csv",
+      "name": "10-30",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "10-30"
+    },
+    {
+      "path": "8-11/data.csv",
+      "name": "8-11",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "8-11"
+    },
+    {
+      "path": "3-70/data.csv",
+      "name": "3-70",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Потрошња антибиотика у заједници и болничком сектору – дефинисане дневне дозе (ДДД) дневно",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Дефинисане дневне дозе (DDD) на хиљаду становника дневно",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Потрошња антибиотика у заједници и болничком сектору – дефинисане дневне дозе (ДДД) дневно"
+    },
+    {
+      "path": "2-10/data.csv",
+      "name": "2-10",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Стопа гојазности према индексу тjелесне масе (BMI)",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Проценат",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Body_Mass_Index",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Прекомјерна тежина",
+                "Предгојазност",
+                "Гојазност",
+                ""
+              ]
+            },
+            "title": "Индекс тjелесне масе"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Стопа гојазности према индексу тjелесне масе (BMI)"
+    },
+    {
       "path": "13-50/data.csv",
       "name": "13-50",
       "profile": "tabular-data-resource",
@@ -2768,8 +2668,8 @@
       "title": "13-50"
     },
     {
-      "path": "9-60/data.csv",
-      "name": "9-60",
+      "path": "7-60/data.csv",
+      "name": "7-60",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -2789,11 +2689,11 @@
           }
         ]
       },
-      "title": "9-60"
+      "title": "Популација која није у могућности да обезбиједи адекватно загријaвање дома"
     },
     {
-      "path": "15-20/data.csv",
-      "name": "15-20",
+      "path": "16-50/data.csv",
+      "name": "16-50",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -2811,7 +2711,53 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Земљишта под заштитом",
+                "Индекс перцепције корупције",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Резултат",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "integer",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Индекс перцепције корупције"
+    },
+    {
+      "path": "15-11/data.csv",
+      "name": "15-11",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Шумска површина",
                 ""
               ]
             },
@@ -2835,11 +2781,11 @@
           }
         ]
       },
-      "title": "Заштићена копнена подручја"
+      "title": "Шумска површина"
     },
     {
-      "path": "12-41/data.csv",
-      "name": "12-41",
+      "path": "17-50/data.csv",
+      "name": "17-50",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -2857,11 +2803,92 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Степен кружне употребе материјала",
+                "Удио еколошких пореза у укупним пореским приходима",
                 ""
               ]
             },
             "title": "SDG Варијабле"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Проценат од укупних прихода од пореза и социјалних доприноса (искључујући импутиране социјалне доприносе)",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Удио еколошких пореза у укупним пореским приходима"
+    },
+    {
+      "path": "4-20/data.csv",
+      "name": "4-20",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Високо образовање према полу, особе старости од 25 до 34 године са високошколском дипломом",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "EDUCATION_LEV",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Високо образовање (нивои 5-8)",
+                ""
+              ]
+            },
+            "title": "Ниво образовања"
+          },
+          {
+            "name": "SEX",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Оба пола",
+                "Мушкарци",
+                "Жене",
+                ""
+              ]
+            },
+            "title": "Пол"
+          },
+          {
+            "name": "AGE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "од 25 до 34 године",
+                ""
+              ]
+            },
+            "title": "Године"
           },
           {
             "name": "UNIT_MEASURE",
@@ -2881,7 +2908,7 @@
           }
         ]
       },
-      "title": "12-41"
+      "title": "Високо образовање према полу"
     },
     {
       "path": "8-40/data.csv",
@@ -2952,6 +2979,242 @@
       "title": "Стопа дуготрајне незапослености"
     },
     {
+      "path": "11-20/data.csv",
+      "name": "11-20",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "11-20"
+    },
+    {
+      "path": "14-60/data.csv",
+      "name": "14-60",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "14-60"
+    },
+    {
+      "path": "6-20/data.csv",
+      "name": "6-20",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Становништво повезано на најмање секундарни третман отпадних вода",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "WW_TP",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Пречишћавање градских, независних и других отпадних вода - најмање секундарни третман",
+                ""
+              ]
+            },
+            "title": "Постројења за пречишћавање отпадних вода"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Проценат",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Становништво повезано на најмање секундарни третман отпадних вода"
+    },
+    {
+      "path": "1-40/data.csv",
+      "name": "1-40",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "1-40"
+    },
+    {
+      "path": "15-42/data.csv",
+      "name": "15-42",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Утицај суше на екосистеме",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "STATINFO",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Годишња вриједност",
+                "Десетогодишњи просjек",
+                ""
+              ]
+            },
+            "title": "Статистичке информације"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Квадратних километара",
+                "Проценат",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Утицај суше на екосистеме"
+    },
+    {
+      "path": "14-50/data.csv",
+      "name": "14-50",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "14-50"
+    },
+    {
+      "path": "13-70/data.csv",
+      "name": "13-70",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "13-70"
+    },
+    {
       "path": "13-21/data.csv",
       "name": "13-21",
       "profile": "tabular-data-resource",
@@ -3000,8 +3263,8 @@
       "title": "Нето емисије гасова са ефектом стаклене баште сектора Коришћење земљишта, промене коришћења земљишта и шумарство (LULUCF)"
     },
     {
-      "path": "16-20/data.csv",
-      "name": "16-20",
+      "path": "1-41/data.csv",
+      "name": "1-41",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -3021,11 +3284,11 @@
           }
         ]
       },
-      "title": "16-20"
+      "title": "1-41"
     },
     {
-      "path": "7-30/data.csv",
-      "name": "7-30",
+      "path": "16-10/data.csv",
+      "name": "16-10",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -3043,19 +3306,31 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Енергетска продуктивност",
+                "Стандардизована стопа смртности због убистава",
                 ""
               ]
             },
             "title": "SDG Варијабле"
           },
           {
+            "name": "SEX",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Оба пола",
+                "Мушкарци",
+                "Жене",
+                ""
+              ]
+            },
+            "title": "Пол"
+          },
+          {
             "name": "UNIT_MEASURE",
             "type": "string",
             "constraints": {
               "enum": [
-                "Евро по килограму еквивалента нафте (KGOE)",
-                "Стандард куповне моћи (PPS) по килограму еквивалента нафте",
+                "Стопа на 100.000 становника",
                 ""
               ]
             },
@@ -3068,7 +3343,7 @@
           }
         ]
       },
-      "title": "Енергетска продуктивност"
+      "title": "Стандардизована стопа смртности због убистава"
     },
     {
       "path": "5-30/data.csv",
@@ -3142,8 +3417,8 @@
       "title": "Разлика у запослености међу половима, према врсти запослења"
     },
     {
-      "path": "8-11/data.csv",
-      "name": "8-11",
+      "path": "9-50/data.csv",
+      "name": "9-50",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -3163,11 +3438,11 @@
           }
         ]
       },
-      "title": "8-11"
+      "title": "9-50"
     },
     {
-      "path": "11-32/data.csv",
-      "name": "11-32",
+      "path": "3-60/data.csv",
+      "name": "3-60",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -3181,26 +3456,28 @@
             "title": "Година"
           },
           {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Индекс прекривања тла",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "3-60"
+    },
+    {
+      "path": "11-11/data.csv",
+      "name": "11-11",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
           {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Квадратни метри по глави становника",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
           },
           {
             "name": "Value",
@@ -3209,7 +3486,55 @@
           }
         ]
       },
-      "title": "Индекс прекривања тла"
+      "title": "11-11"
+    },
+    {
+      "path": "12-31/data.csv",
+      "name": "12-31",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "12-31"
+    },
+    {
+      "path": "17-31/data.csv",
+      "name": "17-31",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "17-31"
     },
     {
       "path": "7-50/data.csv",
@@ -3270,701 +3595,6 @@
         ]
       },
       "title": "Завиност од увоза енергије"
-    },
-    {
-      "path": "9-40/data.csv",
-      "name": "9-40",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Пријаве патената Европском патентном бироу",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "COOP_PTN",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проналазач",
-                "Подносилац захтева",
-                ""
-              ]
-            },
-            "title": "Партнери за сарадњу"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Број",
-                "На милион становника",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Пријаве патената Европском патентном бироу"
-    },
-    {
-      "path": "6-70/data.csv",
-      "name": "6-70",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Пестициди у ријекама"
-    },
-    {
-      "path": "15-50/data.csv",
-      "name": "15-50",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "15-50"
-    },
-    {
-      "path": "2-20/data.csv",
-      "name": "2-20",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "2-20"
-    },
-    {
-      "path": "8-10/data.csv",
-      "name": "8-10",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Реални БДП по глави становника",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Ланчано повезани обими (2020), евро по глави становника",
-                "Ланчано повезани обими, процентуална промјена у относу на претходни период, по глави становника",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Реални БДП по глави становника"
-    },
-    {
-      "path": "1-10/data.csv",
-      "name": "1-10",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Стопа сиромаштва према прагу од 8,30 USD дневно (ПКМ за 2021. годину) (% становништва) - замјенски индикатор",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проценат укупног становништва",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Стопа сиромаштва према прагу од 8,30 USD дневно (ПКМ за 2021. годину) (% становништва) - замјенски индикатор"
-    },
-    {
-      "path": "7-10/data.csv",
-      "name": "7-10",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Примарна потрошња енергије",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Милион тона еквивалента nafte",
-                "Тоне еквивалента нафте (TOE) по глави становника",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Примарна потрошња енергије"
-    },
-    {
-      "path": "16-30/data.csv",
-      "name": "16-30",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "16-30"
-    },
-    {
-      "path": "14-30/data.csv",
-      "name": "14-30",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "14-30"
-    },
-    {
-      "path": "12-10/data.csv",
-      "name": "12-10",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "12-10"
-    },
-    {
-      "path": "8-20/data.csv",
-      "name": "8-20",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Млади који нису запослени и нису у образовању или обуци",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "SEX",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Оба пола",
-                "Мушкарци",
-                "Жене",
-                ""
-              ]
-            },
-            "title": "Пол"
-          },
-          {
-            "name": "AGE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Од 15 до 29 година",
-                ""
-              ]
-            },
-            "title": "Године"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Проценат укупног становништва",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Млади који нису запослени и нису у образовању или обуци"
-    },
-    {
-      "path": "16-50/data.csv",
-      "name": "16-50",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Индекс перцепције корупције",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Резултат",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "integer",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Индекс перцепције корупције"
-    },
-    {
-      "path": "15-60/data.csv",
-      "name": "15-60",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "15-60"
-    },
-    {
-      "path": "16-10/data.csv",
-      "name": "16-10",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Стандардизована стопа смртности због убистава",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "SEX",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Оба пола",
-                "Мушкарци",
-                "Жене",
-                ""
-              ]
-            },
-            "title": "Пол"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Стопа на 100.000 становника",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Стандардизована стопа смртности због убистава"
-    },
-    {
-      "path": "14-10/data.csv",
-      "name": "14-10",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "14-10"
-    },
-    {
-      "path": "13-10/data.csv",
-      "name": "13-10",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Нето домаће емисије гасова са ефектом стаклене баште",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Милион тона еквивалента CO2",
-                "Тоне по глави становника",
-                "Индекс, 1990=100",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Нето домаће емисије гасова са ефектом стаклене баште"
-    },
-    {
-      "path": "1-41/data.csv",
-      "name": "1-41",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "1-41"
-    },
-    {
-      "path": "8-60/data.csv",
-      "name": "8-60",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "SERIES",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Смртоносне несреће на раду на 100 000 радника",
-                ""
-              ]
-            },
-            "title": "SDG Варијабле"
-          },
-          {
-            "name": "SEX",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Оба пола",
-                ""
-              ]
-            },
-            "title": "Пол"
-          },
-          {
-            "name": "UNIT_MEASURE",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Стопа на 100.000 запослених лица",
-                ""
-              ]
-            },
-            "title": "Мјерна јединица"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Смртоноснe несрећe на раду на 100 000 радника"
     },
     {
       "path": "8-30/data.csv",
@@ -4037,8 +3667,8 @@
       "title": "Стопа запослености"
     },
     {
-      "path": "6-60/data.csv",
-      "name": "6-60",
+      "path": "10-41/data.csv",
+      "name": "10-41",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -4056,23 +3686,11 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Индекс експлоатације воде, плус (WEI+)",
+                "Џинијев индекс - замјенски индикатор",
                 ""
               ]
             },
             "title": "SDG Варијабле"
-          },
-          {
-            "name": "STATINFO",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Годишња вриједност",
-                "Четворогодишњи просjек",
-                ""
-              ]
-            },
-            "title": "Статистичке информације"
           },
           {
             "name": "UNIT_MEASURE",
@@ -4092,11 +3710,11 @@
           }
         ]
       },
-      "title": "Индекс експлоатације воде, плус (WEI+)"
+      "title": "Џини индекс - замјенски индикатор"
     },
     {
-      "path": "5-61/data.csv",
-      "name": "5-61",
+      "path": "15-20/data.csv",
+      "name": "15-20",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -4114,30 +3732,77 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Позиције које заузимају жене на вишим руководећим позицијама",
+                "Земљишта под заштитом",
                 ""
               ]
             },
             "title": "SDG Варијабле"
           },
           {
-            "name": "PROF_POS",
+            "name": "UNIT_MEASURE",
             "type": "string",
             "constraints": {
               "enum": [
-                "Неизвршни директори",
-                "Неизвршни и извршни директори",
+                "Проценат",
                 ""
               ]
             },
-            "title": "Професионална позиција"
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Заштићена копнена подручја"
+    },
+    {
+      "path": "4-40/data.csv",
+      "name": "4-40",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Петнаестогодишњаци са слабим успјехом  у читању, математици или природним наукама",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "EDUCATIONAL_AREA",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Читање",
+                "Математика",
+                "Природне науке",
+                ""
+              ]
+            },
+            "title": "ОБЛАСТ ОБРАЗОВАЊА"
           },
           {
             "name": "SEX",
             "type": "string",
             "constraints": {
               "enum": [
-                "Жене",
+                "Оба пола",
                 ""
               ]
             },
@@ -4148,6 +3813,194 @@
             "type": "string",
             "constraints": {
               "enum": [
+                "Проценат укупног становништва",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Петнаестогодишњаци са слабим успјехом у читању, математици или природним наукама"
+    },
+    {
+      "path": "3-42/data.csv",
+      "name": "3-42",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "3-42"
+    },
+    {
+      "path": "14-40/data.csv",
+      "name": "14-40",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "14-40"
+    },
+    {
+      "path": "9-40/data.csv",
+      "name": "9-40",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Пријаве патената Европском патентном бироу",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "COOP_PTN",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Проналазач",
+                "Подносилац захтева",
+                ""
+              ]
+            },
+            "title": "Партнери за сарадњу"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Број",
+                "На милион становника",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Пријаве патената Европском патентном бироу"
+    },
+    {
+      "path": "4-10/data.csv",
+      "name": "4-10",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Рано напуштање образовања и обуке по полу",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "Labour_force_and_employment_status",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Становништво",
+                ""
+              ]
+            },
+            "title": "Радна снага и статус запослености"
+          },
+          {
+            "name": "SEX",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Оба пола",
+                "Мушкарци",
+                "Жене",
+                ""
+              ]
+            },
+            "title": "Пол"
+          },
+          {
+            "name": "AGE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "од 18 до 24 године",
+                ""
+              ]
+            },
+            "title": "Године"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
                 "Проценат",
                 ""
               ]
@@ -4161,7 +4014,7 @@
           }
         ]
       },
-      "title": "Позиције које заузимају жене на вишим руководећим позицијама"
+      "title": "Рано напуштање образовања и обуке по полу"
     },
     {
       "path": "5-11/data.csv",
@@ -4221,32 +4074,8 @@
       "title": "Физичко и сексуално насиље над женама по старосним групама"
     },
     {
-      "path": "6-40/data.csv",
-      "name": "6-40",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Година"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Вриједност"
-          }
-        ]
-      },
-      "title": "Нитрати у подземним водама"
-    },
-    {
-      "path": "2-10/data.csv",
-      "name": "2-10",
+      "path": "17-60/data.csv",
+      "name": "17-60",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -4264,7 +4093,75 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Стопа гојазности према индексу тjелесне масе (BMI)",
+                "Покривеност брзим интернетом према врсти подручја",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "URBANISATION",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Сва подручја",
+                ""
+              ]
+            },
+            "title": "Степен урбанизације"
+          },
+          {
+            "name": "INET_TEC",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Фиксне мреже веома великог капацитета (VHCN)",
+                ""
+              ]
+            },
+            "title": "Интернет технологије"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Проценат домаћинстава",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Покривеност брзим интернетом према врсти подручја"
+    },
+    {
+      "path": "6-30/data.csv",
+      "name": "6-30",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Удио водних тијела са добром квалитетом површинских и подземних вода - замјенски индикатор",
                 ""
               ]
             },
@@ -4282,17 +4179,28 @@
             "title": "Мјерна јединица"
           },
           {
-            "name": "Body_Mass_Index",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Прекомјерна тежина",
-                "Предгојазност",
-                "Гојазност",
-                ""
-              ]
-            },
-            "title": "Индекс тjелесне масе"
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Удио водних тијела са добром квалитетом површинских и подземних вода - замјенски индикатор"
+    },
+    {
+      "path": "16-30/data.csv",
+      "name": "16-30",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
           },
           {
             "name": "Value",
@@ -4301,11 +4209,11 @@
           }
         ]
       },
-      "title": "Стопа гојазности према индексу тjелесне масе (BMI)"
+      "title": "16-30"
     },
     {
-      "path": "7-11/data.csv",
-      "name": "7-11",
+      "path": "11-32/data.csv",
+      "name": "11-32",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -4323,7 +4231,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Финална потрошња енергије",
+                "Индекс прекривања тла",
                 ""
               ]
             },
@@ -4334,8 +4242,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Милион тона еквивалента nafte",
-                "Тоне еквивалента нафте (TOE) по глави становника",
+                "Квадратни метри по глави становника",
                 ""
               ]
             },
@@ -4348,11 +4255,11 @@
           }
         ]
       },
-      "title": "Финална потрошња енергије"
+      "title": "Индекс прекривања тла"
     },
     {
-      "path": "3-30/data.csv",
-      "name": "3-30",
+      "path": "5-40/data.csv",
+      "name": "5-40",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -4370,18 +4277,29 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Преваленција пушења према полу",
+                "Лица ван радне снаге због обавеза бриге о другима по полу",
                 ""
               ]
             },
             "title": "SDG Варијабле"
           },
           {
+            "name": "Reason",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Брига о одраслима са инвалидитетом или дјеци",
+                ""
+              ]
+            },
+            "title": "Разлог"
+          },
+          {
             "name": "AGE",
             "type": "string",
             "constraints": {
               "enum": [
-                "15 година и више",
+                "од 20 до 64 године",
                 ""
               ]
             },
@@ -4393,7 +4311,6 @@
             "constraints": {
               "enum": [
                 "Оба пола",
-                "Мушкарци",
                 "Жене",
                 ""
               ]
@@ -4406,6 +4323,7 @@
             "constraints": {
               "enum": [
                 "Проценат укупног становништва",
+                "Проценат становништва ван радне снаге која жели да ради",
                 ""
               ]
             },
@@ -4418,11 +4336,11 @@
           }
         ]
       },
-      "title": "Преваленција пушења према полу"
+      "title": "Лица ван радне снаге због обавеза бриге о другима по полу"
     },
     {
-      "path": "14-40/data.csv",
-      "name": "14-40",
+      "path": "13-10/data.csv",
+      "name": "13-10",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -4436,13 +4354,95 @@
             "title": "Година"
           },
           {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Нето домаће емисије гасова са ефектом стаклене баште",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Милион тона еквивалента CO2",
+                "Тоне по глави становника",
+                "Индекс, 1990=100",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
             "name": "Value",
             "type": "number",
             "title": "Вриједност"
           }
         ]
       },
-      "title": "14-40"
+      "title": "Нето домаће емисије гасова са ефектом стаклене баште"
+    },
+    {
+      "path": "6-60/data.csv",
+      "name": "6-60",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Година"
+          },
+          {
+            "name": "SERIES",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Индекс експлоатације воде, плус (WEI+)",
+                ""
+              ]
+            },
+            "title": "SDG Варијабле"
+          },
+          {
+            "name": "STATINFO",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Годишња вриједност",
+                "Четворогодишњи просjек",
+                ""
+              ]
+            },
+            "title": "Статистичке информације"
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Проценат",
+                ""
+              ]
+            },
+            "title": "Мјерна јединица"
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "title": "Вриједност"
+          }
+        ]
+      },
+      "title": "Индекс експлоатације воде, плус (WEI+)"
     }
   ]
 }
