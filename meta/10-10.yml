@@ -27,6 +27,8 @@ source_organisation_2:
 source_url_2: 'https://ec.europa.eu/eurostat/databrowser/view/sdg_10_10/default/table'
 
 footer_fields:
+  - label: global_indicators.national-methodology-footer-label
+    value: '<a href="https://bhas.gov.ba/data/Publikacije/Metodologije/SDG_01_2025_MD_0_EN.pdf" target="_blank">BHAS – EU SDG Indicators: Methodology</a>'
   - label: global_indicators.metadata-footer-label
     value: '<a href="https://ec.europa.eu/eurostat/cache/metadata/en/sdg_10_10_esmsip2.htm" target="_blank">Eurostat Metadata Report (sdg_10_10)</a>'
 
